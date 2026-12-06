@@ -15,7 +15,10 @@
     <form id="form1" runat="server">
        <div id="div1" runat="server"> <br />
           
-           <asp:TextBox ID="TextBox1" TextMode="Color" runat="server" OnTextChanged="TextBox1_TextChanged" AutoPostBack="True"></asp:TextBox><br/> <br />
+           <asp:TextBox ID="TextBox1" TextMode="Color" runat="server" OnTextChanged="TextBox1_TextChanged" AutoPostBack="true"></asp:TextBox><br/> <br />
+           <asp:Button ID="BTN1" runat="server" Text="Cick To Change Color"/>
+           
+           
        </div>
     </form>
 </body>

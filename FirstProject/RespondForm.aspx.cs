@@ -9,8 +9,6 @@ namespace FirstProject
             //string name =Request.Form["name"];
             //string mobile = Request.Form["mobile"];
             //string email = Request.Form["email"];
-
-
             //WILL ALSO WORK
             string name =Request["name"];
             string mobile = Request["mobile"];  

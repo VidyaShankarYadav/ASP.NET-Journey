@@ -24,7 +24,8 @@
             <asp:ListItem Text="-Air Conditioner-" Value="item6"></asp:ListItem>
         </asp:DropDownList>
         <asp:RequiredFieldValidator ID="rfv1" runat="server" ControlToValidate="ddl" ErrorMessage="please select 1 value from list" Display="Dynamic" ForeColor="Red" SetFocusOnError="true" InitialValue="ns"></asp:RequiredFieldValidator><br />
-        <asp:Button ID="Button1" runat="server" Text="Button" Height="31px" Width="77px" />
+        <asp:Button ID="Button1" runat="server" Text="Button" Height="31px" Width="77px" OnClick="Button1_Click" />
+        <asp:Label ID="label1" runat="server" Text=""></asp:Label>
 
         
     </form>

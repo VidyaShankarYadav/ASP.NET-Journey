@@ -11,7 +11,20 @@ namespace FirstProject
     {
         protected void Page_Load(object sender, EventArgs e)
         {
+            if (!IsPostBack)
+                TextBox1.Focus();
+        }
 
+        protected void Buttons_Command(object sender, CommandEventArgs e)
+        {
+            int num1 = int.Parse(TextBox1.Text);
+            int num2 = int.Parse(TextBox2.Text);
+            int num3 = 0;
+
+            switch (e.CommandName)
+            {
+
+            }
         }
     }
 }

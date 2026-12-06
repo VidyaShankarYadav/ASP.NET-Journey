@@ -7,9 +7,8 @@ namespace FirstProject
     {
         protected void Page_Load(object sender, EventArgs e)
         {
-            //this.UnobtrusiveValidationMode = UnobtrusiveValidationMode.None;
+            if (!IsPostBack)
+                TextBox1.Focus();
         }
-
-      
     }
 }

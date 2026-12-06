@@ -72,12 +72,17 @@
     <Content Include="Calculator3.aspx" />
     <Content Include="CheckBoxes.aspx" />
     <Content Include="ColorDialogue.aspx" />
+    <Content Include="CRUDDemo.aspx" />
+    <Content Include="CSDB_INSERT_EMP.aspx" />
+    <Content Include="DBExample.aspx" />
     <Content Include="Failure3.aspx" />
     <Content Include="First.aspx" />
     <Content Include="Global.asax" />
+    <Content Include="HitCount.aspx" />
     <Content Include="Login3.aspx" />
     <Content Include="LoginForm.aspx" />
     <Content Include="LoginForm2.aspx" />
+    <Content Include="Northwind_Customers_Select.aspx" />
     <Content Include="Product.xml" />
     <Content Include="RespondForm.aspx" />
     <Content Include="Success3.aspx" />
@@ -124,6 +129,27 @@
     <Compile Include="ColorDialogue.aspx.designer.cs">
       <DependentUpon>ColorDialogue.aspx</DependentUpon>
     </Compile>
+    <Compile Include="CRUDDemo.aspx.cs">
+      <DependentUpon>CRUDDemo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CRUDDemo.aspx.designer.cs">
+      <DependentUpon>CRUDDemo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CSDB_INSERT_EMP.aspx.cs">
+      <DependentUpon>CSDB_INSERT_EMP.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CSDB_INSERT_EMP.aspx.designer.cs">
+      <DependentUpon>CSDB_INSERT_EMP.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DBExample.aspx.cs">
+      <DependentUpon>DBExample.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DBExample.aspx.designer.cs">
+      <DependentUpon>DBExample.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Failure3.aspx.cs">
       <DependentUpon>Failure3.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -141,6 +167,13 @@
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
+    <Compile Include="HitCount.aspx.cs">
+      <DependentUpon>HitCount.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HitCount.aspx.designer.cs">
+      <DependentUpon>HitCount.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Login3.aspx.cs">
       <DependentUpon>Login3.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -154,6 +187,13 @@
     </Compile>
     <Compile Include="LoginForm.aspx.designer.cs">
       <DependentUpon>LoginForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Northwind_Customers_Select.aspx.cs">
+      <DependentUpon>Northwind_Customers_Select.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Northwind_Customers_Select.aspx.designer.cs">
+      <DependentUpon>Northwind_Customers_Select.aspx</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="RespondForm.aspx.cs">
